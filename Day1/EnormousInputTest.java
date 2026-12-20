@@ -10,7 +10,7 @@ import java.io.InputStreamReader;
 
 
 // Remember that the class name should be "Main" and should be "public".
-public class Main {
+public class EnormousInputTest {
 	public static void main(String[] args) {
 		// System.in and System.out are input and output streams, respectively.
 		InputStream inputStream = System.in;
