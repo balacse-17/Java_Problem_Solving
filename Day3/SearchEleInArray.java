@@ -1,0 +1,12 @@
+package Day3;
+
+public class SearchEleInArray {
+    public static String solve(int N, int X, int[] A) {
+    for(int i=0;i<N;i++){
+        if(A[i]==X){
+            return "YES";
+        }
+    }
+    return "NO";
+}
+}
