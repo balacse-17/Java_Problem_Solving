@@ -1,4 +1,3 @@
-package Day6;
 
 import java.util.*;
 //Repeated problem Day 3

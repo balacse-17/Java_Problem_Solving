@@ -1,7 +1,7 @@
 package Day2;
 import java.util.*;
 
-public class Main {
+class SimpleStatistic {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
         int t = scanner.nextInt();

@@ -1,4 +1,4 @@
-package Day6;
+
 class Solution {
     public boolean isPowerOfThree(int n) {
         if(n<=0){

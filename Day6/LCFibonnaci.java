@@ -1,4 +1,3 @@
-package Day6;
 
 class Solution {
     public int fib(int n) {
